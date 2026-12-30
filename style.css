@@ -1,0 +1,390 @@
+/* Basic Settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F7F3EB;
+    color: #252525;
+}
+
+/* Navbar */
+header {
+    padding: 20px 7%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #C83B22;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 35px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #252525;
+    font-size: 15px;
+}
+
+.nav-links a:hover {
+    color: #C83B22;
+}
+
+.nav-btn,
+.btn {
+    display: inline-block;
+    background-color: #C83B22;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 7%;
+    gap: 40px;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-content h1 {
+    font-size: 52px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+    color: #666;
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 330px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/* Popular Dishes */
+.menu {
+    padding: 65px 7%;
+    text-align: center;
+}
+
+.menu h2,
+.testimonials h2 {
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+.food-container {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+.food-card {
+    flex: 1;
+    background: white;
+    padding: 18px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.food-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.food-card h3 {
+    margin: 18px 0 10px;
+    font-size: 19px;
+}
+
+.food-card p {
+    color: #C83B22;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.food-card button {
+    background: #C83B22;
+    color: white;
+    border: none;
+    padding: 11px 22px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+/* About Section */
+.about {
+    display: flex;
+    align-items: center;
+    gap: 55px;
+    padding: 80px 7%;
+}
+
+.about-image,
+.about-content {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.about-content h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.about-content h3 {
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.about-content p {
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.about-content .btn {
+    margin-top: 10px;
+}
+
+/* Testimonials */
+.testimonials {
+    padding: 65px 7%;
+    text-align: center;
+}
+
+.review-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.review-card {
+    background: white;
+    width: 350px;
+    padding: 28px;
+    border-radius: 15px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.10);
+}
+
+.review-card p {
+    line-height: 1.7;
+    color: #555;
+    margin-bottom: 18px;
+}
+
+.review-card h3 {
+    margin-bottom: 8px;
+}
+
+.review-card span {
+    display: block;
+    color: #E8AE28;
+    margin-bottom: 8px;
+    letter-spacing: 3px;
+}
+
+.review-card small {
+    color: #888;
+}
+
+/* Final CTA */
+.cta {
+    text-align: center;
+    padding: 55px 20px 75px;
+}
+
+.cta h2 {
+    font-size: 36px;
+    margin-bottom: 25px;
+}
+
+/* Footer */
+footer {
+    background: #252525;
+    color: white;
+    padding: 45px 7% 20px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    padding-bottom: 40px;
+}
+
+.footer-container h3 {
+    margin-bottom: 18px;
+}
+
+.footer-container a {
+    display: block;
+    text-decoration: none;
+    color: #D9D9D9;
+    margin-bottom: 12px;
+}
+
+.footer-container p {
+    color: #D9D9D9;
+    margin-bottom: 12px;
+}
+
+.copyright {
+    border-top: 1px solid #555;
+    text-align: center;
+    padding-top: 20px;
+    color: #D9D9D9;
+    font-size: 13px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .navbar,
+    .nav-links,
+    .hero,
+    .food-container,
+    .about,
+    .review-container,
+    .footer-container {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        gap: 15px;
+        align-items: center;
+        margin: 20px 0;
+    }
+
+    .hero-content h1 {
+        font-size: 38px;
+    }
+
+    .food-card,
+    .review-card {
+        width: 100%;
+    }
+
+    .about {
+        gap: 30px;
+    }
+
+    .cta h2 {
+        font-size: 27px;
+    }
+}
+
+/* Shopping Cart Styling */
+.cart-section {
+    background-color: #ffffff;
+    padding: 35px;
+    margin: 30px auto;
+    width: 85%;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+#cart-items button {
+    background-color: #c65340;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-left: 12px;
+}
+
+#cart-items button:hover {
+    background-color: #a94332;
+}
+
+.cart-section h2 {
+    color: #252525;
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+#cart-items p {
+    padding: 12px;
+    margin: 10px 0;
+    background-color: #F7F3EB;
+    border-radius: 8px;
+}
+
+.cart-section h3 {
+    margin-top: 20px;
+    color: #c65340;
+}
+.cart-section p {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cart-section button {
+    background-color: #C94C4C;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.cart-section button:hover {
+    background-color: #A94332;
+}
+#cart-items button {
+    background-color: #c65340;
+    color: white;
+    border: none;
+    padding: 7px 14px;
+    margin-left: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#cart-items button:hover {
+    background-color: #a94030;
+}
